@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>學術論文雷達 2026-12-06</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;900&family=UnifrakturMaguntia&display=swap">
+<style>
+body { margin:0; padding:24px 12px; background:#d9cfb8; }
+.paper {
+  max-width: 920px; margin: 0 auto; padding: 28px 34px 36px;
+  background-color: #f3ead3;
+  background-image: radial-gradient(ellipse at center, rgba(255,250,235,.55) 0%, rgba(214,196,156,.35) 100%);
+  color: #2a2118;
+  font-family: "Noto Serif TC", "PMingLiU", "新細明體", "MingLiU", "Songti TC", Georgia, "Times New Roman", serif;
+  border: 1px solid #b9a77f;
+  box-shadow: 0 2px 14px rgba(60,40,10,.25);
+}
+.ear { display:flex; justify-content:space-between; font-size:12px; color:#5a4a36; letter-spacing:1px; }
+.masthead {
+  text-align:center; margin: 6px 0 4px; padding: 8px 0 6px;
+  border-top: 4px double #2a2118; border-bottom: 1px solid #2a2118;
+}
+.masthead .name {
+  font-family: "UnifrakturMaguntia", "Old English Text MT", "Noto Serif TC", "PMingLiU", serif;
+  font-size: 54px; line-height: 1.05; letter-spacing: 6px; font-weight: 900; margin: 0;
+}
+.masthead .tag { font-size: 13px; letter-spacing: 4px; color:#4a3b2a; margin-top: 4px; }
+.dateline {
+  display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
+  font-size: 13px; padding: 5px 2px; border-bottom: 4px double #2a2118; margin-bottom: 18px;
+}
+.section { margin-top: 22px; }
+.section-head {
+  text-align:center; font-size: 22px; font-weight: 900; letter-spacing: 8px;
+  border-top: 2px solid #2a2118; border-bottom: 1px solid #2a2118; padding: 5px 0; margin-bottom: 6px;
+}
+.section-note { text-align:center; font-size: 13px; font-style: italic; color:#5a4a36; margin: 0 0 14px; }
+.columns { column-count: 2; column-gap: 32px; column-rule: 1px solid #a8956c; }
+.article { break-inside: avoid; -webkit-column-break-inside: avoid; page-break-inside: avoid;
+  padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px dashed #a8956c; }
+.headline { font-size: 21px; font-weight: 900; line-height: 1.3; margin: 0 0 4px; }
+.headline a { color:#2a2118; text-decoration:none; border-bottom: 1px solid #2a2118; }
+.byline { font-size: 12px; color:#5a4a36; letter-spacing: 1px; margin-bottom: 8px; }
+.body { font-size: 15px; line-height: 1.85; text-align: justify; margin: 0 0 6px; }
+.body.lead::first-letter { float:left; font-size: 46px; line-height: .9; font-weight: 900; padding: 4px 6px 0 0; }
+.label { font-weight: 900; }
+.photo { margin: 4px 0 10px; border: 1px solid #8f7d58; padding: 4px; background: #e9dfc4; }
+.photo img { display:block; width:100%; height:auto; max-height: 260px; object-fit: contain; background:#fff; }
+.photo .cap { font-size: 11px; color:#5a4a36; margin-top: 3px; letter-spacing: 1px; }
+.raw { font-size: 12px; color:#6b5a44; font-style: italic; }
+.empty { text-align:center; font-style: italic; color:#5a4a36; }
+.foot { margin-top: 26px; padding-top: 8px; border-top: 4px double #2a2118;
+  text-align:center; font-size: 12px; color:#5a4a36; letter-spacing: 1px; }
+@media (max-width: 640px) {
+  .paper { padding: 18px 16px 24px; }
+  .masthead .name { font-size: 36px; letter-spacing: 3px; }
+  .columns { column-count: 1; }
+}
+</style>
+</head>
+<body>
+<div class="paper">
+  <div class="ear"><span>自動編採．本機發行</span><span>第 20261206 號</span></div>
+  <div class="masthead">
+    <div class="name">學術日報</div>
+    <div class="tag">ARXIV 電機相關新論文．每日精選三篇</div>
+  </div>
+  <div class="dateline"><span>中華民國一一五年十二月六日　星期日</span><span>學術論文雷達 2026-12-06</span></div>
+  <div class="section"><div class="section-head">今日要聞</div><div class="columns"><div class="article"><div class="headline"><a href="http://arxiv.org/pdf/2612.06244v1" target="_blank">CBVF：用強化學習訓練安全過濾器的值函數</a></div><div class="byline">本報訊｜eess.SY 系統與控制｜作者：Manuel Hess, Matthew Kim, Dylan Hirsch, Azra Begzadic, Jorge Cortes, Soeren Hohmann, Sylvia Herbert</div><div class="photo"><a href="https://arxiv.org/html/2612.06244v1/Graphical_abstract.png" target="_blank"><img src="https://arxiv.org/html/2612.06244v1/Graphical_abstract.png" alt="CBVF：用強化學習訓練安全過濾器的值函數" loading="lazy"></a><div class="cap">圖：取自論文原文（點圖看原圖）</div></div><p class="body lead">安全過濾器（在控制指令送出前做檢查與修正的程式）常用學習出來的安全函數（CBF）判斷會不會撞到障礙物。CBF 有近似誤差時，求解可能無解；放寬安全條件可以避開無解，但系統可能慢慢靠近障礙物。本文改用強化學習學習 CBVF（控制屏障值函數），讓系統在安全範圍外也能被導回安全區。作者用有限時間的強化學習求解，再把結果凍結成不隨時間變化的過濾器。</p><p class="body"><span class="label">【實際應用】</span>用在無人機避障。飛控程式送出的動作先經過這個過濾器，若動作會讓無人機太靠近障礙物，就自動修正。</p><p class="body"><span class="label">【跟你的關係】</span>你的無人機避障專題可以在控制指令之後加一道安全檢查，用來限制靠近障礙物的動作。</p><p class="body"><span class="label">【原文標題】</span>How and Why to Train Your Control Barrier-Value Function</p></div><div class="article"><div class="headline"><a href="http://arxiv.org/pdf/2612.06301v1" target="_blank">Agentic Policies：不重新訓練，用現成語言模型加外部框架控制機器人的教學</a></div><div class="byline">本報訊｜cs.RO 機器人｜作者：Benjamin A. Christie, Simon Stepputtis, Dylan P. Losey</div><p class="body lead">機器人通用化的常見做法是訓練大型基礎模型，但機器人資料少又貴。Agentic policy 改用現成的語言或視覺語言模型（能同時讀文字與看圖的模型），再加上設計者自己寫的外部框架（harness，包含工具、提示詞與執行流程）。模型不在機器人上訓練，而是每一輪決定要感測或移動什麼，看過結果後再決定下一步。本文是給設計者的教學。</p><p class="body"><span class="label">【實際應用】</span>例如讓 Raspberry Pi 控制的機械臂或小車，依文字指令自己看畫面、分步驟完成動作。</p><p class="body"><span class="label">【跟你的關係】</span>你的無人機專題已用 Raspberry Pi 串接感測器，這篇說明如何把語言模型接到這類硬體上。</p><p class="body"><span class="label">【原文標題】</span>Agentic Policies: A Tutorial</p></div><div class="article"><div class="headline"><a href="http://arxiv.org/pdf/2612.05548v1" target="_blank">用大型語言模型依評分標準批改電機多步驟作業的網頁系統</a></div><div class="byline">本報訊｜cs.ET 新興技術｜作者：Hao Ni, Zi Wang, Lili Chen, Gavin Buskes</div><p class="body lead">電機作業常有多個計算步驟，老師需要對照評分標準（rubric，每個步驟的評分條件）逐步批改，花費很多時間。本文開發一套網頁系統，用預先訓練好的大型語言模型（LLM）檢查多步驟解答，並產生形成性回饋（學習過程中的修正建議，不是最終成績）。研究目標是做出可實際部署的系統，並評估其回饋能否接近人工批改者。</p><p class="body"><span class="label">【實際應用】</span>可用在課後作業的初步批改，學生先看到步驟層級的回饋，再由老師複核最後成績。</p><p class="body"><span class="label">【跟你的關係】</span>你是電機系學生，這套系統批改的是電機類計算作業，評分標準的設計方式可以參考。</p><p class="body"><span class="label">【原文標題】</span>Design and Evaluation of a Generative AI-Supported Feedback System in Electrical and Electronic Engineering</p></div></div></div>
+  <div class="foot">本期由 Claude 依讀者簡介編選。資料來源：arXiv API；點標題可讀 PDF 原文。覺得有用的論文可記在 liked.txt。</div>
+</div>
+</body>
+</html>
