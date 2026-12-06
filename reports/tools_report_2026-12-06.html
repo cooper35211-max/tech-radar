@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術雷達 2026-12-06</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;900&family=UnifrakturMaguntia&display=swap">
+<style>
+body { margin:0; padding:24px 12px; background:#d9cfb8; }
+.paper {
+  max-width: 920px; margin: 0 auto; padding: 28px 34px 36px;
+  background-color: #f3ead3;
+  background-image: radial-gradient(ellipse at center, rgba(255,250,235,.55) 0%, rgba(214,196,156,.35) 100%);
+  color: #2a2118;
+  font-family: "Noto Serif TC", "PMingLiU", "新細明體", "MingLiU", "Songti TC", Georgia, "Times New Roman", serif;
+  border: 1px solid #b9a77f;
+  box-shadow: 0 2px 14px rgba(60,40,10,.25);
+}
+.ear { display:flex; justify-content:space-between; font-size:12px; color:#5a4a36; letter-spacing:1px; }
+.masthead {
+  text-align:center; margin: 6px 0 4px; padding: 8px 0 6px;
+  border-top: 4px double #2a2118; border-bottom: 1px solid #2a2118;
+}
+.masthead .name {
+  font-family: "UnifrakturMaguntia", "Old English Text MT", "Noto Serif TC", "PMingLiU", serif;
+  font-size: 54px; line-height: 1.05; letter-spacing: 6px; font-weight: 900; margin: 0;
+}
+.masthead .tag { font-size: 13px; letter-spacing: 4px; color:#4a3b2a; margin-top: 4px; }
+.dateline {
+  display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
+  font-size: 13px; padding: 5px 2px; border-bottom: 4px double #2a2118; margin-bottom: 18px;
+}
+.section { margin-top: 22px; }
+.section-head {
+  text-align:center; font-size: 22px; font-weight: 900; letter-spacing: 8px;
+  border-top: 2px solid #2a2118; border-bottom: 1px solid #2a2118; padding: 5px 0; margin-bottom: 6px;
+}
+.section-note { text-align:center; font-size: 13px; font-style: italic; color:#5a4a36; margin: 0 0 14px; }
+.columns { column-count: 2; column-gap: 32px; column-rule: 1px solid #a8956c; }
+.article { break-inside: avoid; -webkit-column-break-inside: avoid; page-break-inside: avoid;
+  padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px dashed #a8956c; }
+.headline { font-size: 21px; font-weight: 900; line-height: 1.3; margin: 0 0 4px; }
+.headline a { color:#2a2118; text-decoration:none; border-bottom: 1px solid #2a2118; }
+.byline { font-size: 12px; color:#5a4a36; letter-spacing: 1px; margin-bottom: 8px; }
+.body { font-size: 15px; line-height: 1.85; text-align: justify; margin: 0 0 6px; }
+.body.lead::first-letter { float:left; font-size: 46px; line-height: .9; font-weight: 900; padding: 4px 6px 0 0; }
+.label { font-weight: 900; }
+.photo { margin: 4px 0 10px; border: 1px solid #8f7d58; padding: 4px; background: #e9dfc4; }
+.photo img { display:block; width:100%; height:auto; max-height: 260px; object-fit: contain; background:#fff; }
+.photo .cap { font-size: 11px; color:#5a4a36; margin-top: 3px; letter-spacing: 1px; }
+.raw { font-size: 12px; color:#6b5a44; font-style: italic; }
+.empty { text-align:center; font-style: italic; color:#5a4a36; }
+.foot { margin-top: 26px; padding-top: 8px; border-top: 4px double #2a2118;
+  text-align:center; font-size: 12px; color:#5a4a36; letter-spacing: 1px; }
+@media (max-width: 640px) {
+  .paper { padding: 18px 16px 24px; }
+  .masthead .name { font-size: 36px; letter-spacing: 3px; }
+  .columns { column-count: 1; }
+}
+</style>
+</head>
+<body>
+<div class="paper">
+  <div class="ear"><span>自動編採．本機發行</span><span>第 20261206 號</span></div>
+  <div class="masthead">
+    <div class="name">技術雷達報</div>
+    <div class="tag">新技術．老技術．跨界驚喜　每三日刊</div>
+  </div>
+  <div class="dateline"><span>中華民國一一五年十二月六日　星期日</span><span>技術雷達 2026-12-06</span></div>
+  <div class="section"><div class="section-head">第一版　新技術</div><p class="section-note">近 90 天內誕生、已獲社群關注的專案。</p><div class="columns"><div class="article"><div class="headline"><a href="https://github.com/BoumedineBillal/esp32-pie-asr" target="_blank">esp32-pie-asr</a></div><div class="byline">本報訊｜硬體／電路板｜BoumedineBillal/esp32-pie-asr｜星數 62｜2026 年建立｜C++</div><div class="photo"><a href="https://raw.githubusercontent.com/BoumedineBillal/esp32-pie-asr/main/assets/video-thumbnail.png" target="_blank"><img src="https://raw.githubusercontent.com/BoumedineBillal/esp32-pie-asr/main/assets/video-thumbnail.png" alt="esp32-pie-asr" loading="lazy"></a><div class="cap">圖：取自 BoumedineBillal/esp32-pie-asr 專案說明（點圖看原圖）</div></div><p class="body lead">這是在 ESP32-P4 微控制器晶片上直接執行的英文語音辨識程式。模型約 6570 萬個參數，權重壓縮成 2 或 4 位元，邊收音邊辨識，速度比即時還快。</p><p class="body"><span class="label">【實際應用】</span>可以做離線語音指令，例如用語音控制馬達或燈光，不需要連到雲端服務。</p><p class="body"><span class="label">【跟你的關係】</span>你在無人機專題用 Arduino 做超音波測距，這個專案是在 MCU 上直接跑神經網路，可以參考它如何壓縮權重。</p></div><div class="article"><div class="headline"><a href="https://github.com/RomanSlack/jev-drone" target="_blank">jev-drone</a></div><div class="byline">本報訊｜無人載具｜RomanSlack/jev-drone｜星數 307｜2026 年建立｜Python</div><div class="photo"><a href="https://raw.githubusercontent.com/RomanSlack/jev-drone/main/docs/climb.png" target="_blank"><img src="https://raw.githubusercontent.com/RomanSlack/jev-drone/main/docs/climb.png" alt="jev-drone" loading="lazy"></a><div class="cap">圖：取自 RomanSlack/jev-drone 專案說明（點圖看原圖）</div></div><p class="body lead">這是用 MuJoCo 物理模擬器（可以模擬物體運動與接觸的開源環境）做的無人機專案。無人機只靠攝影機影像飛行，小型判斷模型（專案名為 TypeSafe Jev）在迴圈中以 2.5Hz 運作。</p><p class="body"><span class="label">【實際應用】</span>可以先在電腦模擬環境中測試純視覺避障的控制邏輯，再搬到實機上驗證。</p><p class="body"><span class="label">【跟你的關係】</span>你的避障系統用超音波與雙目深度估測，這個專案只用攝影機，可以對照兩種感測方式的差異。</p></div><div class="article"><div class="headline"><a href="https://github.com/ronitgupta138/Vox-Intel-Engine" target="_blank">Vox-Intel-Engine</a></div><div class="byline">本報訊｜訊號處理｜ronitgupta138/Vox-Intel-Engine｜星數 46｜2026 年建立｜Python</div><p class="body lead">這是用 Python 寫的即時語音分析程式，以 FastAPI 提供網路介面。用自相關法估計音高，用 FFT（快速傅立葉轉換，把訊號拆成各頻率成分）計算頻譜能量。</p><p class="body"><span class="label">【實際應用】</span>可以用來量測講話音高是否穩定、語速是否過快，也可以當作聲音訊號處理的練習範例。</p><p class="body"><span class="label">【跟你的關係】</span>你的 Flask 監控網頁是 Python 網頁後端，這個專案用 FastAPI 做同類型的介面，可以比較兩種框架的寫法。</p></div><div class="article"><div class="headline"><a href="https://github.com/nunes1545/openscad" target="_blank">openscad</a></div><div class="byline">本報訊｜機構設計／3D 列印｜nunes1545/openscad｜星數 321｜2026 年建立｜Rust</div><div class="photo"><a href="https://raw.githubusercontent.com/nunes1545/openscad/main/assets/cover.png" target="_blank"><img src="https://raw.githubusercontent.com/nunes1545/openscad/main/assets/cover.png" alt="openscad" loading="lazy"></a><div class="cap">圖：取自 nunes1545/openscad 專案說明（點圖看原圖）</div></div><p class="body lead">這是 Windows 上的參數化 3D 建模程式，用 OpenSCAD 腳本描述形狀，改參數就能重新生成模型。可即時預覽，並匯出 STL（3D 列印常用的模型檔格式）。</p><p class="body"><span class="label">【實際應用】</span>可以設計 3D 列印的感測器支架或外殼，改孔距、壁厚等參數後直接匯出 STL 列印。</p><p class="body"><span class="label">【跟你的關係】</span>你做過 3D 列印感測器支架，這個工具用參數控制尺寸，可以拿來重做或改良那個支架。</p></div><div class="article"><div class="headline"><a href="https://github.com/ianhequn/agent-home-robot-hub" target="_blank">agent-home-robot-hub</a></div><div class="byline">本報訊｜機器人｜ianhequn/agent-home-robot-hub｜星數 193｜2026 年建立｜HTML</div><p class="body lead">這是以 ROS 2（機器人作業系統，讓各個程式模組互相傳訊息的框架）為基礎的家用機器人專案。內容包含一套回饋測試框架，以及一份讓 AI 代理人接入新感測器的 Skill 指令檔。</p><p class="body"><span class="label">【實際應用】</span>可以參考它如何把感測器接進 ROS 2，用在家用機器人的感知與回饋測試。</p><p class="body"><span class="label">【跟你的關係】</span>你的無人機專題是 Arduino、Raspberry Pi、筆電三層分工，這裡的 ROS 2 也是把感測與控制拆成獨立模組，可以對照。</p></div></div></div><div class="section"><div class="section-head">第二版　老技術新啟發</div><p class="section-note">問世超過 3 年的經典專案，看看前人怎麼解決問題。</p><div class="columns"><div class="article"><div class="headline"><a href="https://github.com/eclipse-mosquitto/mosquitto" target="_blank">mosquitto</a></div><div class="byline">本報訊｜系統整合／IoT｜eclipse-mosquitto/mosquitto｜星數 11,532｜2016 年建立｜C</div><p class="body lead">這是開源的 MQTT 伺服器（MQTT 是一種輕量的訊息協定，裝置用主題發布與訂閱資料）。以 C 語言寫成，資源用量低，可以在樹莓派上執行。</p><p class="body"><span class="label">【實際應用】</span>ESP32 或 Raspberry Pi 可以把感測器數值發布到某個主題，網頁或手機再訂閱並顯示。</p><p class="body"><span class="label">【跟你的關係】</span>你的 Flask 監控網頁若要即時接收 Arduino 或樹莓派的資料，MQTT 可以取代定時輪詢的做法。</p></div><div class="article"><div class="headline"><a href="https://github.com/paparazzi/paparazzi" target="_blank">paparazzi</a></div><div class="byline">本報訊｜無人載具｜paparazzi/paparazzi｜星數 1,728｜2010 年建立｜C</div><p class="body lead">這是 2010 年起開源的無人機飛控軟硬體專案，包含地面站、自動駕駛韌體與硬體設計。它是無人機自動飛行的經典實作，原始碼公開可讀。</p><p class="body"><span class="label">【實際應用】</span>可以研究飛控程式如何讀取感測器、執行航點任務，學習自動駕駛的程式架構。</p><p class="body"><span class="label">【跟你的關係】</span>你做過無人機避障，這個專案把飛控與地面站分開，可以拿來對照你自己系統的三層分工。</p></div><div class="article"><div class="headline"><a href="https://github.com/yaqwsx/jlcparts" target="_blank">jlcparts</a></div><div class="byline">本報訊｜硬體／電路板｜yaqwsx/jlcparts｜星數 855｜2020 年建立｜Python</div><div class="photo"><a href="https://user-images.githubusercontent.com/1590880/93708766-32ab0d80-fb39-11ea-8365-da2ca1b13d8b.jpg" target="_blank"><img src="https://user-images.githubusercontent.com/1590880/93708766-32ab0d80-fb39-11ea-8365-da2ca1b13d8b.jpg" alt="jlcparts" loading="lazy"></a><div class="cap">圖：取自 yaqwsx/jlcparts 專案說明（點圖看原圖）</div></div><p class="body lead">這是 JLCPCB 組裝服務可用零件的參數搜尋工具（JLCPCB 是中國的 PCB 打樣與組裝服務）。可以依電阻值、封裝尺寸等條件篩選零件。</p><p class="body"><span class="label">【實際應用】</span>畫 KiCad 電路板時，先用參數找到 JLCPCB 可組裝的電阻或電容，再寫進物料清單（BOM）。</p><p class="body"><span class="label">【跟你的關係】</span>你在學 KiCad 電路板設計，這個工具對應選料步驟，可以避免畫完板子才發現找不到可組裝的零件。</p></div></div></div><div class="section"><div class="section-head">第三版　跨界驚喜</div><p class="section-note">你的領域之外，但可能帶來意外靈感的東西。</p><div class="columns"><div class="article"><div class="headline"><a href="https://github.com/sm0svx/svxlink" target="_blank">svxlink</a></div><div class="byline">本報訊｜跨界：ham-radio｜sm0svx/svxlink｜星數 543｜2014 年建立｜C++</div><p class="body lead">這是在 Linux 上執行的業餘無線電中繼站（repeater，接收一端訊號後再轉發出去的設備）軟體。支援 EchoLink（透過網際網路連接無線電台的系統），附 Qt 圖形介面的 Qtel 客戶端。</p><p class="body"><span class="label">【實際應用】</span>可以在樹莓派或 Linux 主機上架設中繼站，並透過 EchoLink 連到其他地區的電台。</p></div><div class="article"><div class="headline"><a href="https://github.com/matplotlib/matplotlib" target="_blank">matplotlib</a></div><div class="byline">本報訊｜跨界：data-visualization｜matplotlib/matplotlib｜星數 23,620｜2011 年建立｜Python</div><div class="photo"><a href="https://matplotlib.org/stable/_static/readme_preview.png" target="_blank"><img src="https://matplotlib.org/stable/_static/readme_preview.png" alt="matplotlib" loading="lazy"></a><div class="cap">圖：取自 matplotlib/matplotlib 專案說明（點圖看原圖）</div></div><p class="body lead">這是 Python 的繪圖程式庫，可以畫折線圖、散佈圖、頻譜圖等，常用於科學計算與資料分析。</p><p class="body"><span class="label">【實際應用】</span>可以把感測器記錄的加速度或溫度資料畫成曲線，檢查訊號是否有雜訊或異常。也可以畫 FFT 之後的頻譜。</p><p class="body"><span class="label">【跟你的關係】</span>你做過無人船實地下水測試，若有記錄到數據，可以用它畫圖分析，直接放進報告。</p></div></div></div>
+  <div class="foot">本期由 Claude 依讀者簡介編選。資料來源：GitHub Search API。覺得有用的題目可記在 liked.txt，之後的選題會參考。</div>
+</div>
+</body>
+</html>
