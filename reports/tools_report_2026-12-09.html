@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技術雷達 2026-12-09</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;900&family=UnifrakturMaguntia&display=swap">
+<style>
+body { margin:0; padding:24px 12px; background:#d9cfb8; }
+.paper {
+  max-width: 920px; margin: 0 auto; padding: 28px 34px 36px;
+  background-color: #f3ead3;
+  background-image: radial-gradient(ellipse at center, rgba(255,250,235,.55) 0%, rgba(214,196,156,.35) 100%);
+  color: #2a2118;
+  font-family: "Noto Serif TC", "PMingLiU", "新細明體", "MingLiU", "Songti TC", Georgia, "Times New Roman", serif;
+  border: 1px solid #b9a77f;
+  box-shadow: 0 2px 14px rgba(60,40,10,.25);
+}
+.ear { display:flex; justify-content:space-between; font-size:12px; color:#5a4a36; letter-spacing:1px; }
+.masthead {
+  text-align:center; margin: 6px 0 4px; padding: 8px 0 6px;
+  border-top: 4px double #2a2118; border-bottom: 1px solid #2a2118;
+}
+.masthead .name {
+  font-family: "UnifrakturMaguntia", "Old English Text MT", "Noto Serif TC", "PMingLiU", serif;
+  font-size: 54px; line-height: 1.05; letter-spacing: 6px; font-weight: 900; margin: 0;
+}
+.masthead .tag { font-size: 13px; letter-spacing: 4px; color:#4a3b2a; margin-top: 4px; }
+.dateline {
+  display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
+  font-size: 13px; padding: 5px 2px; border-bottom: 4px double #2a2118; margin-bottom: 18px;
+}
+.section { margin-top: 22px; }
+.section-head {
+  text-align:center; font-size: 22px; font-weight: 900; letter-spacing: 8px;
+  border-top: 2px solid #2a2118; border-bottom: 1px solid #2a2118; padding: 5px 0; margin-bottom: 6px;
+}
+.section-note { text-align:center; font-size: 13px; font-style: italic; color:#5a4a36; margin: 0 0 14px; }
+.columns { column-count: 2; column-gap: 32px; column-rule: 1px solid #a8956c; }
+.article { break-inside: avoid; -webkit-column-break-inside: avoid; page-break-inside: avoid;
+  padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px dashed #a8956c; }
+.headline { font-size: 21px; font-weight: 900; line-height: 1.3; margin: 0 0 4px; }
+.headline a { color:#2a2118; text-decoration:none; border-bottom: 1px solid #2a2118; }
+.byline { font-size: 12px; color:#5a4a36; letter-spacing: 1px; margin-bottom: 8px; }
+.body { font-size: 15px; line-height: 1.85; text-align: justify; margin: 0 0 6px; }
+.body.lead::first-letter { float:left; font-size: 46px; line-height: .9; font-weight: 900; padding: 4px 6px 0 0; }
+.label { font-weight: 900; }
+.photo { margin: 4px 0 10px; border: 1px solid #8f7d58; padding: 4px; background: #e9dfc4; }
+.photo img { display:block; width:100%; height:auto; max-height: 260px; object-fit: contain; background:#fff; }
+.photo .cap { font-size: 11px; color:#5a4a36; margin-top: 3px; letter-spacing: 1px; }
+.raw { font-size: 12px; color:#6b5a44; font-style: italic; }
+.empty { text-align:center; font-style: italic; color:#5a4a36; }
+.foot { margin-top: 26px; padding-top: 8px; border-top: 4px double #2a2118;
+  text-align:center; font-size: 12px; color:#5a4a36; letter-spacing: 1px; }
+@media (max-width: 640px) {
+  .paper { padding: 18px 16px 24px; }
+  .masthead .name { font-size: 36px; letter-spacing: 3px; }
+  .columns { column-count: 1; }
+}
+</style>
+</head>
+<body>
+<div class="paper">
+  <div class="ear"><span>自動編採．本機發行</span><span>第 20261209 號</span></div>
+  <div class="masthead">
+    <div class="name">技術雷達報</div>
+    <div class="tag">新技術．老技術．跨界驚喜　每三日刊</div>
+  </div>
+  <div class="dateline"><span>中華民國一一五年十二月九日　星期三</span><span>技術雷達 2026-12-09</span></div>
+  <div class="section"><div class="section-head">第一版　新技術</div><p class="section-note">近 90 天內誕生、已獲社群關注的專案。</p><div class="columns"><div class="article"><div class="headline"><a href="https://github.com/jlcjak/neurband" target="_blank">neurband</a></div><div class="byline">本報訊｜硬體／電路板｜jlcjak/neurband｜星數 223｜2026 年建立｜Python</div><div class="photo"><a href="https://raw.githubusercontent.com/jlcjak/neurband/main/docs/media/real_wrist.jpg" target="_blank"><img src="https://raw.githubusercontent.com/jlcjak/neurband/main/docs/media/real_wrist.jpg" alt="neurband" loading="lazy"></a><div class="cap">圖：取自 jlcjak/neurband 專案說明（點圖看原圖）</div></div><p class="body lead">開源手腕帶，用來量測手臂肌肉的表面肌電訊號（肌肉收縮時皮膚上的微弱電訊號）。有 8 個通道，用 ADS1298 訊號讀取晶片加上 nRF52832 藍牙晶片，電路板用 KiCad 畫，外殼可以 3D 列印。</p><p class="body"><span class="label">【實際應用】</span>用手腕肌肉動作控制遙控車或機械手臂，做人機介面實驗。</p><p class="body"><span class="label">【跟你的關係】</span>你做過 KiCad 電路板設計與 3D 列印感測器支架，這個專案的電路與外殼流程和你做過的一樣。</p></div><div class="article"><div class="headline"><a href="https://github.com/andrisgauracs/whistle-esp32" target="_blank">whistle-esp32</a></div><div class="byline">本報訊｜AI 應用｜andrisgauracs/whistle-esp32｜星數 266｜2026 年建立｜C</div><p class="body lead">在 ESP32-S3 微控制器上執行的離線語音辨識程式，不需要連網。按住按鈕說出一種顏色，支援 7 種語言，LED 會亮成那個顏色。</p><p class="body"><span class="label">【實際應用】</span>做離線語音控制的小裝置，例如用說話開關燈或下達機器人指令。</p><p class="body"><span class="label">【跟你的關係】</span>你做過 Arduino 韌體，這個專案是把語音辨識直接寫在 MCU 上，屬於同一類嵌入式開發。</p></div><div class="article"><div class="headline"><a href="https://github.com/sayborok/swarmpilot" target="_blank">swarmpilot</a></div><div class="byline">本報訊｜無人載具｜sayborok/swarmpilot｜星數 11｜2026 年建立｜Python</div><div class="photo"><a href="https://raw.githubusercontent.com/sayborok/swarmpilot/main/docs/media/swarmpilot_demo.gif" target="_blank"><img src="https://raw.githubusercontent.com/sayborok/swarmpilot/main/docs/media/swarmpilot_demo.gif" alt="swarmpilot" loading="lazy"></a><div class="cap">圖：取自 sayborok/swarmpilot 專案說明（點圖看原圖）</div></div><p class="body lead">開源無人機群飛控制程式，附網頁地面站（用電腦監看與下指令的介面）。支援編隊飛行、禁飛區繞行、多目標追蹤，並可透過 MAVLink（無人機常用通訊協定）與 UDP 網路傳送指令。</p><p class="body"><span class="label">【實際應用】</span>在電腦上設定多架無人機的航點與隊形，再由程式把指令送給飛控。</p><p class="body"><span class="label">【跟你的關係】</span>你的無人機專題有 Flask 監控網頁，這個專案是類似的網頁地面站，可以對照它的做法。</p></div><div class="article"><div class="headline"><a href="https://github.com/wrong-nebula/sculta" target="_blank">sculta</a></div><div class="byline">本報訊｜機構設計／3D 列印｜wrong-nebula/sculta｜星數 13,994｜2026 年建立｜Rust</div><div class="photo"><a href="https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_hero.png" target="_blank"><img src="https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_hero.png" alt="sculta" loading="lazy"></a><div class="cap">圖：取自 wrong-nebula/sculta 專案說明（點圖看原圖）</div></div><p class="body lead">用 Rust 寫的 3D 建模引擎，程式檔約 1.2 MB，不需要開圖形介面。用 B-rep（用曲面邊界描述實體的建模方式）建模，可以用指令列或 MCP 伺服器（讓 AI 工具呼叫的介面）操作。</p><p class="body"><span class="label">【實際應用】</span>用程式參數一次產生多種尺寸的支架，輸出後拿去 3D 列印。</p><p class="body"><span class="label">【跟你的關係】</span>你做過 3D 列印感測器支架，這個工具能用參數產生零件，適合之後重複修改尺寸的情況。</p></div><div class="article"><div class="headline"><a href="https://github.com/suyash-singh101/fast-dpdfnet" target="_blank">fast-dpdfnet</a></div><div class="byline">本報訊｜訊號處理｜suyash-singh101/fast-dpdfnet｜星數 435｜2026 年建立｜Python</div><div class="photo"><a href="https://raw.githubusercontent.com/suyash-singh101/fast-dpdfnet/main/docs/audio/spectrogram_comparison.png" target="_blank"><img src="https://raw.githubusercontent.com/suyash-singh101/fast-dpdfnet/main/docs/audio/spectrogram_comparison.png" alt="fast-dpdfnet" loading="lazy"></a><div class="cap">圖：取自 suyash-singh101/fast-dpdfnet 專案說明（點圖看原圖）</div></div><p class="body lead">DPDFNet 即時語音降噪模型的加速版本。作者說 CPU 用量最多降 82%–84%，模型大小減少 67%。語音降噪就是濾掉背景噪音、保留人聲。</p><p class="body"><span class="label">【實際應用】</span>在低功耗的嵌入式裝置上做即時語音降噪，當作語音指令辨識的前處理。</p><p class="body"><span class="label">【跟你的關係】</span>你把訊號處理列為想多了解的領域，這個專案可以看到模型如何縮小、加速，方便部署到小型裝置。</p></div></div></div><div class="section"><div class="section-head">第二版　老技術新啟發</div><p class="section-note">問世超過 3 年的經典專案，看看前人怎麼解決問題。</p><div class="columns"><div class="article"><div class="headline"><a href="https://github.com/AtsushiSakai/PythonRobotics" target="_blank">PythonRobotics</a></div><div class="byline">本報訊｜無人載具｜AtsushiSakai/PythonRobotics｜星數 31,056｜2016 年建立｜Python</div><div class="photo"><a href="https://github.com/AtsushiSakai/PythonRobotics/raw/master/icon.png?raw=true" target="_blank"><img src="https://github.com/AtsushiSakai/PythonRobotics/raw/master/icon.png?raw=true" alt="PythonRobotics" loading="lazy"></a><div class="cap">圖：取自 AtsushiSakai/PythonRobotics 專案說明（點圖看原圖）</div></div><p class="body lead">Python 寫的機器人演算法範例與教材，涵蓋路徑規劃、定位（估計機器人自己的位置）與控制等主題。</p><p class="body"><span class="label">【實際應用】</span>學習 A* 與 RRT 等路徑規劃演算法，再移植到自己的機器人或無人船上。</p><p class="body"><span class="label">【跟你的關係】</span>你想多了解機器人與無人載具，可以先在電腦上驗證演算法，再搬到你的無人船或無人機。</p></div><div class="article"><div class="headline"><a href="https://github.com/RT-Thread/rt-thread" target="_blank">rt-thread</a></div><div class="byline">本報訊｜嵌入式／韌體｜RT-Thread/rt-thread｜星數 12,389｜2013 年建立｜C</div><div class="photo"><a href="https://raw.githubusercontent.com/RT-Thread/rt-thread/master/documentation/figures/logo.png" target="_blank"><img src="https://raw.githubusercontent.com/RT-Thread/rt-thread/master/documentation/figures/logo.png" alt="rt-thread" loading="lazy"></a><div class="cap">圖：取自 RT-Thread/rt-thread 專案說明（點圖看原圖）</div></div><p class="body lead">開源的即時作業系統（RTOS，能同時管理多個工作任務的小型系統），常用於 IoT 裝置。以 C 語言寫成，支援 STM32 等多種微控制器。</p><p class="body"><span class="label">【實際應用】</span>在 STM32 上同時執行感測器讀取、網路傳送與按鍵處理，各自當成一個執行緒。</p><p class="body"><span class="label">【跟你的關係】</span>你做過 Arduino 與 Raspberry Pi 的系統，RTOS 可以用來管理 MCU 上的多個任務，和你的嵌入式學習直接相關。</p></div><div class="article"><div class="headline"><a href="https://github.com/belangeo/pyo" target="_blank">pyo</a></div><div class="byline">本報訊｜訊號處理｜belangeo/pyo｜星數 1,458｜2015 年建立｜Python</div><p class="body lead">用 Python 寫的音訊合成與處理模組，底層以 C 語言實作，可以即時產生聲音，也能做濾波與效果處理。</p><p class="body"><span class="label">【實際應用】</span>用 Python 寫簡單的合成器，或加上延遲、濾波等效果器。</p><p class="body"><span class="label">【跟你的關係】</span>你會 Python，也對訊號處理有興趣，可以用它實際練習濾波器與訊號產生。</p></div></div></div><div class="section"><div class="section-head">第三版　跨界驚喜</div><p class="section-note">你的領域之外，但可能帶來意外靈感的東西。</p><div class="columns"><div class="article"><div class="headline"><a href="https://github.com/microsoft/Data-Science-For-Beginners" target="_blank">Data-Science-For-Beginners</a></div><div class="byline">本報訊｜跨界：data-visualization｜microsoft/Data-Science-For-Beginners｜星數 38,298｜2021 年建立｜Jupyter Notebook</div><div class="photo"><a href="https://raw.githubusercontent.com/microsoft/Data-Science-For-Beginners/main/sketchnotes/00-Title.png" target="_blank"><img src="https://raw.githubusercontent.com/microsoft/Data-Science-For-Beginners/main/sketchnotes/00-Title.png" alt="Data-Science-For-Beginners" loading="lazy"></a><div class="cap">圖：取自 microsoft/Data-Science-For-Beginners 專案說明（點圖看原圖）</div></div><p class="body lead">微軟出的資料科學入門課程，共 10 週、20 堂課，用 Jupyter Notebook（可以邊寫程式邊看結果的筆記本格式）練習，以 Python 資料處理為主。</p><p class="body"><span class="label">【實際應用】</span>用感測器記錄的資料練習整理與統計，例如無人機飛行時的高度與距離紀錄。</p><p class="body"><span class="label">【跟你的關係】</span>你的無人機與電路專題會收集感測資料，這套課程可以補上資料整理與分析的基礎。</p></div><div class="article"><div class="headline"><a href="https://github.com/subframe7536/maple-font" target="_blank">maple-font</a></div><div class="byline">本報訊｜設計／美術｜subframe7536/maple-font｜星數 30,177｜2022 年建立｜Python</div><div class="photo"><a href="https://raw.githubusercontent.com/subframe7536/maple-font/variable/resources/header.png" target="_blank"><img src="https://raw.githubusercontent.com/subframe7536/maple-font/variable/resources/header.png" alt="maple-font" loading="lazy"></a><div class="cap">圖：取自 subframe7536/maple-font 專案說明（點圖看原圖）</div></div><p class="body lead">開源等寬字型，字角是圓的，支援連字（數個符號組合成一個字形）與 Nerd Font 圖示（終端機可顯示的小圖標），外觀參數可自行調整。</p><p class="body"><span class="label">【實際應用】</span>裝到 VS Code 或終端機當程式字型，寫 Python 或 Java 時比較好讀。</p><p class="body"><span class="label">【跟你的關係】</span>你對設計與美術有興趣，這套字型是為看程式碼設計的，可以直接裝到你平常寫程式的編輯器。</p></div></div></div>
+  <div class="foot">本期由 Claude 依讀者簡介編選。資料來源：GitHub Search API。覺得有用的題目可記在 liked.txt，之後的選題會參考。</div>
+</div>
+</body>
+</html>
